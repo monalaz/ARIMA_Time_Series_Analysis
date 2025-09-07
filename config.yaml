@@ -1,0 +1,9 @@
+data_dir: "./data"
+prices_file: "Foreign_Exchange_Rates.csv"   # <-- değişti
+constituents_file: "sp500 2021.csv"
+
+ticker: "AAPL"
+horizon: 20
+test_ratio: 0.2
+min_train: 500
+seasonal_period: 5
